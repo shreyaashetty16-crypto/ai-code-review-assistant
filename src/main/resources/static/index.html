@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Code Review Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>AI Code Review Assistant</h1>
+
+<textarea id="code" rows="15" cols="80"
+          placeholder="Paste your Java or Python code here"></textarea>
+
+<br><br>
+
+<select id="language">
+    <option value="Java">Java</option>
+    <option value="Python">Python</option>
+</select>
+
+<button onclick="reviewCode()">Review Code</button>
+
+<h2>AI Review</h2>
+
+<pre id="result"></pre>
+
+<script src="script.js"></script>
+
+</body>
+</html>
